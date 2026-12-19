@@ -72,7 +72,7 @@ if __name__ == "__main__":
         appDir = os.path.dirname(os.path.abspath(__file__))
         successLangs = []
         failedLangs = []
-        for lan in ["de", "en", "es", "fr", "ja", "ko", "ru", "tr", "zh_CN"]:
+        for lan in ["de", "en", "es", "fr", "ja", "ko", "ru", "tr", "zh_CN", "pt_BR"]:
             orcaFileName = "OrcaSlicer_%s.po" % lan
             ffFileName = "flashforge_%s.po" % lan
             replaceFileName = "orca_%s.po" % lan
@@ -82,7 +82,7 @@ if __name__ == "__main__":
             replaceFilePath = os.path.join(appDir, "../flashforge", lan, replaceFileName)
             dstFilePath = os.path.join(appDir, "../../resources/i18n", lan, dstFileName)
             moFilePath = os.path.join(appDir, "../../resources/i18n", lan, "Orca-Flashforge.mo")
-            if lan in ["de", "en", "es", "fr", "ja", "ko", "ru", "tr", "zh_CN"]:
+            if lan in ["de", "en", "es", "fr", "ja", "ko", "ru", "tr", "zh_CN", "pt_BR"]:
                 _replaceMsgStr(orcaFilePath, replaceFilePath)
             if os.path.exists(orcaFilePath):
                 _appendPo(orcaFilePath, ffFilePath, dstFilePath)

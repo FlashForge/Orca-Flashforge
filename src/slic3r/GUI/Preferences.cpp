@@ -139,7 +139,8 @@ wxBoxSizer *PreferencesDialog::create_item_language_combobox(wxString title, wxS
         wxLANGUAGE_KOREAN,
         wxLANGUAGE_SPANISH,
         wxLANGUAGE_RUSSIAN,
-        wxLANGUAGE_TURKISH
+        wxLANGUAGE_TURKISH,
+        wxLANGUAGE_PORTUGUESE_BRAZILIAN
     };
 
     auto translations = wxTranslations::Get()->GetAvailableTranslations(SLIC3R_APP_KEY);
