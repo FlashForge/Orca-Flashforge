@@ -1,0 +1,2291 @@
+msgid "Based on BambuStudio and PrusaSlicer"
+msgstr "Baseado no BambuStudio e no PrusaSlicer"
+
+msgid "The Flash Studio needs an upgrade"
+msgstr "O Flash Studio precisa ser atualizado"
+
+msgid "Unable to connect to the Internet!"
+msgstr "Não foi possível conectar à Internet!"
+
+msgid ""
+"Flash Studio is based on OrcaSlicer by Softfever, and OrcaSlicer is based "
+"on BambuStudio by Bambulab, which is from PrusaSlicer by Prusa Research.  "
+"PrusaSlicer is from Slic3r by Alessandro Ranellucci and the RepRap community"
+msgstr ""
+"O Flash Studio é baseado no OrcaSlicer da Softfever, e o OrcaSlicer é "
+"baseado no BambuStudio da Bambulab, que vem do PrusaSlicer da Prusa "
+"Research.  O PrusaSlicer vem do Slic3r de Alessandro Ranellucci e da "
+"comunidade RepRap"
+
+msgid "Flash Studio is based on OrcaSlicer by SoftFever."
+msgstr "O Flash Studio é baseado no OrcaSlicer da SoftFever."
+
+msgid ""
+"Another virtual camera is running.\n"
+"Flash Studio supports only a single virtual camera.\n"
+"Do you want to stop this virtual camera?"
+msgstr ""
+"Outra câmera virtual está em execução.\n"
+"O Flash Studio suporta apenas uma única câmera virtual.\n"
+"Deseja parar esta câmera virtual?"
+
+msgid ""
+"The .gcode.3mf file contains no G-code data.Please slice it with "
+"Flash Studio and export a new .gcode.3mf file."
+msgstr ""
+"O arquivo .gcode.3mf não contém dados de G-code. Por favor, fatie-o com o "
+"Flash Studio e exporte um novo arquivo .gcode.3mf."
+
+msgctxt "Flashforge"
+msgid "Device Status"
+msgstr "Status do Dispositivo"
+
+msgid ""
+"If enabled, sets Flash Studio as default application to open .3mf files"
+msgstr ""
+"Se ativado, define o Flash Studio como aplicativo padrão para abrir arquivos "
+".3mf"
+
+msgid ""
+"If enabled, sets Flash Studio as default application to open .stl files"
+msgstr ""
+"Se ativado, define o Flash Studio como aplicativo padrão para abrir arquivos "
+".stl"
+
+msgid ""
+"If enabled, sets Flash Studio as default application to open .step files"
+msgstr ""
+"Se ativado, define o Flash Studio como aplicativo padrão para abrir arquivos "
+".step"
+
+msgid "Please login first."
+msgstr "Por favor, faça login primeiro."
+
+msgid "Are you sure to unbind this device?"
+msgstr "Tem certeza de que deseja desvincular este dispositivo?"
+
+msgid "Question"
+msgstr "Pergunta"
+
+msgid "No printer connected, please connect printer first!"
+msgstr ""
+"Nenhuma impressora conectada, por favor, conecte uma impressora primeiro!"
+
+msgid ""
+"Step 1, please confirm Flash Studio and your printer are in the same LAN."
+msgstr ""
+"Passo 1, confirme se o Flash Studio e sua impressora estão na mesma LAN."
+
+msgid "Get Code"
+msgstr "Obter Código"
+
+msgid "Phone Login/ Register"
+msgstr "Entrar/ Cadastrar por Telefone"
+
+msgid "Password Login"
+msgstr "Entrar com Senha"
+
+msgid "Please enter your account"
+msgstr "Por favor, insira sua conta"
+
+msgid "Mobile phone number error"
+msgstr "Erro no número de celular"
+
+msgid "Phone Number / email"
+msgstr "Número de telefone / e-mail"
+
+msgid "Verify code is incorrect"
+msgstr "O código de verificação está incorreto"
+
+msgid "Read and Agree to Accept"
+msgstr "Li e aceito os"
+
+msgid "《Term "
+msgstr "《Termos "
+
+msgid "of "
+msgstr "de "
+
+msgid "Service》"
+msgstr "Serviço》"
+
+msgid "《Term of Service》"
+msgstr "《Termos de Serviço》"
+
+msgid "《Privacy Policy》"
+msgstr "《Política de Privacidade》"
+
+msgid "Register"
+msgstr "Cadastrar"
+
+msgid "Forget Password"
+msgstr "Esqueci a Senha"
+
+msgid "Account/verification code empty. Please enter."
+msgstr "Conta/código de verificação vazio. Por favor, preencha."
+
+msgid "Please check the agreement first."
+msgstr "Por favor, aceite o contrato primeiro."
+
+msgid "User not registered"
+msgstr "Usuário não cadastrado"
+
+msgid "Account/password empty. Please enter."
+msgstr "Conta/senha vazia. Por favor, preencha."
+
+msgid "Email Address Error"
+msgstr "Erro no Endereço de E-mail"
+
+msgid "Password is incorrect"
+msgstr "A senha está incorreta"
+
+msgid "Code"
+msgstr "Código"
+
+msgid "Phone Number"
+msgstr "Número de Telefone"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Machine Type"
+msgstr "Tipo de Máquina"
+
+msgid "LAN"
+msgstr "LAN"
+
+msgid "Login out"
+msgstr "Sair"
+
+msgid "cancel"
+msgstr "cancelar"
+
+msgid "confirm"
+msgstr "confirmar"
+
+msgid ""
+"The current device has \n"
+"no printing projects"
+msgstr ""
+"O dispositivo atual não tem \n"
+"projetos de impressão"
+
+msgid "Material Station"
+msgstr "Estação de Material"
+
+msgid "Start Filtering"
+msgstr "Iniciar Filtragem"
+
+msgid "Internal Circulate"
+msgstr "Circulação Interna"
+
+msgid "External Circulate"
+msgstr "Circulação Externa"
+
+msgid "file name:"
+msgstr "nome do arquivo:"
+
+msgid "Device offline"
+msgstr "Dispositivo offline"
+
+msgid "clear"
+msgstr "limpar"
+
+msgid "Info and Control"
+msgstr "Informações e Controle"
+
+msgid "file: "
+msgstr "arquivo: "
+
+msgid "h "
+msgstr "h "
+
+msgid "min "
+msgstr "min "
+
+msgid "Remaining Time"
+msgstr "Tempo Restante"
+
+msgid "pause print"
+msgstr "pausar impressão"
+
+msgid "cancel print"
+msgstr "cancelar impressão"
+
+msgid "Whether Cancel Printing"
+msgstr "Deseja cancelar a impressão?"
+
+msgid "yes"
+msgstr "sim"
+
+msgid "no"
+msgstr "não"
+
+msgid "Local File List"
+msgstr "Lista de Arquivos Locais"
+
+msgid "print"
+msgstr "imprimir"
+
+msgid "idle"
+msgstr "ocioso"
+
+msgid "completed"
+msgstr "concluído"
+
+msgid "Print completed,clean platform!"
+msgstr "Impressão concluída, limpe a plataforma!"
+
+msgid "Total Time"
+msgstr "Tempo Total"
+
+msgid "busy"
+msgstr "ocupado"
+
+msgid "Print cancelled,in cache command"
+msgstr "Impressão cancelada, comando em cache"
+
+msgid "pause"
+msgstr "pausado"
+
+msgid "continue print"
+msgstr "continuar impressão"
+
+msgid "pausing"
+msgstr "pausando"
+
+msgid "heating"
+msgstr "aquecendo"
+
+msgid "printing"
+msgstr "imprimindo"
+
+msgid "The maximum temperature cannot exceed"
+msgstr "A temperatura máxima não pode exceder"
+
+msgid "Spray Nozzle"
+msgstr "Bico"
+
+msgid "Print Size"
+msgstr "Volume de Impressão"
+
+msgid "Firmware Version"
+msgstr "Versão do Firmware"
+
+msgid "Serial Number"
+msgstr "Número de Série"
+
+msgid "Private Material Statistics"
+msgstr "Estatísticas de Materiais Privados"
+
+msgid "Paused"
+msgstr "Pausado"
+
+msgid "The printer move out of range.Please go home again!"
+msgstr ""
+"A impressora saiu do limite de movimento. Faça o retorno à origem novamente!"
+
+msgid "Lost communication with MCU eboard"
+msgstr "Comunicação perdida com a placa eletrônica MCU"
+
+msgid "TMC reports error:GSTAT"
+msgstr "O TMC relatou erro:GSTAT"
+
+msgid "Unable to read tmc"
+msgstr "Não foi possível ler o tmc"
+
+msgid "MCU eboard: Unable to connect"
+msgstr "Placa eletrônica MCU: não foi possível conectar"
+
+msgid "Nozzle temperature error."
+msgstr "Erro de temperatura do bico."
+
+msgid "Extruder not heating at expected.Please check extruder."
+msgstr "A extrusora não está aquecendo como esperado. Verifique a extrusora."
+
+msgid "Platform not heating at expected.Please check platform."
+msgstr "A plataforma não está aquecendo como esperado. Verifique a plataforma."
+
+msgid "Chamber not heating at expected.Please check chamber."
+msgstr "A câmara não está aquecendo como esperado. Verifique a câmara."
+
+msgid "Host error, please restart !"
+msgstr "Erro no host, reinicie!"
+
+msgid "Z-Axis go home error."
+msgstr "Erro de retorno à origem do eixo Z."
+
+msgid "Y-Axis go home error."
+msgstr "Erro de retorno à origem do eixo Y."
+
+msgid "X-Axis go home error."
+msgstr "Erro de retorno à origem do eixo X."
+
+msgid "Extruder temperature error !"
+msgstr "Erro de temperatura da extrusora!"
+
+msgid "Platform temperature error !"
+msgstr "Erro de temperatura da plataforma!"
+
+msgid "Move queue overflow"
+msgstr "Estouro da fila de movimentos"
+
+msgid "No filament"
+msgstr "Sem filamento"
+
+msgid "Select a slot, and click the \"Load\" or \n\"Unload\" button to load or unload \nfilament."
+msgstr ""
+"Selecione um espaço e clique no botão \"Carregar\" ou \n"
+"\"Descarregar\" para carregar ou descarregar \n"
+"o filamento."
+
+msgctxt "filament"
+msgid "Load"
+msgstr "Carregar"
+
+msgctxt "filament"
+msgid "Unload"
+msgstr "Descarregar"
+
+msgid "Heat up"
+msgstr "Aquecer"
+
+msgid "Cut off filament"
+msgstr "Cortar o filamento"
+
+msgid "Retract filament"
+msgstr "Retrair o filamento"
+
+msgid "Complete"
+msgstr "Concluir"
+
+msgid "Push filament"
+msgstr "Empurrar o filamento"
+
+msgctxt "Flashforge"
+msgid "Purge old filament"
+msgstr "Purgar filamento antigo"
+
+msgctxt "filament"
+msgid "Unknown"
+msgstr "Desconhecido"
+
+msgid "Color Library"
+msgstr "Biblioteca de Cores"
+
+msgid "Print File"
+msgstr "Imprimir Arquivo"
+
+msgid "Material in the material station"
+msgstr "Esta impressora não relata uma estação de material"
+
+msgid "Only support selecting materials of the same type"
+msgstr "Só é possível selecionar materiais do mesmo tipo"
+
+msgid "Filament type and color set in the slicer"
+msgstr "Tipo e cor do filamento definidos no fatiador"
+
+msgid "Slot number and the color of the\n"
+"filament in the current slot"
+msgstr ""
+"Número do espaço e cor do\n"
+"filamento no espaço atual"
+
+msgid "Printing Time"
+msgstr "Tempo de Impressão"
+
+msgid "IP-Address"
+msgstr "Endereço IP"
+
+msgid "Non-Flashforge build plate detected. Print quality may not be guaranteed."
+msgstr ""
+"Detectada uma placa de impressão que não é da Flashforge. A qualidade de "
+"impressão pode não ser garantida."
+
+msgid "Continue printing"
+msgstr "Continuar impressão"
+
+msgid "Stop printing (replace the build plate)"
+msgstr "Parar impressão (substituir a placa de impressão)"
+
+msgid "Lidar detected first-layer defects. Please check and decide whether to continue printing."
+msgstr ""
+"O Lidar detectou defeitos na primeira camada. Verifique e decida se deseja "
+"continuar a impressão."
+
+msgid "Continue printing (defects acceptable)"
+msgstr "Continuar impressão (defeitos aceitáveis)"
+
+msgid "Stop printing"
+msgstr "Parar impressão"
+
+msgctxt "Flashforge"
+msgid "Flow Calibration"
+msgstr "Calibração de Fluxo"
+
+msgctxt "Flashforge"
+msgid "First Layer Inspection"
+msgstr "Inspeção da Primeira Camada"
+
+msgctxt "Flashforge"
+msgid "Downloading"
+msgstr "Baixando"
+
+msgid "Unable to download some videos. Please try again later!"
+msgstr "Não foi possível baixar alguns vídeos. Tente novamente mais tarde!"
+
+msgid "Failed videos:"
+msgstr "Vídeos com falha:"
+
+msgid "Delete selected file(s)?"
+msgstr "Excluir o(s) arquivo(s) selecionado(s)?"
+
+msgid "Download complete."
+msgstr "Download concluído."
+
+msgid "Download failed. Please try again later!"
+msgstr "Falha no download. Tente novamente mais tarde!"
+
+msgid "The network is unstable. Please try again."
+msgstr "A rede está instável. Tente novamente."
+
+msgid "Lidar focus failure detected. Please check the Lidar."
+msgstr "Falha de foco do Lidar detectada. Verifique o Lidar."
+
+msgid "For an improved experience, please restart Flash Studio to load resources."
+msgstr ""
+"Para uma experiência melhor, reinicie o Flash Studio para carregar os "
+"recursos."
+
+msgid "Printer out of range. Please home again!"
+msgstr "Impressora fora do limite. Faça o retorno à origem novamente!"
+
+msgid "Communication with MCU interrupted!"
+msgstr "Comunicação com o MCU interrompida!"
+
+msgid "X/Y/Z/E TMC error: GSTAT!"
+msgstr "Erro de TMC X/Y/Z/E: GSTAT!"
+
+msgid "X/Y/Z/E motor TMC chip communication error!"
+msgstr "Erro de comunicação do chip TMC do motor X/Y/Z/E!"
+
+msgid "MCU: Unable to connect!"
+msgstr "MCU: não foi possível conectar!"
+
+msgid "Nozzle temperature below minimum temperature!"
+msgstr "Temperatura do bico abaixo da temperatura mínima!"
+
+msgid "Extruder T0 not heating as expected!"
+msgstr "A extrusora T0 não está aquecendo como esperado!"
+
+msgid "Extruder T1 not heating as expected!"
+msgstr "A extrusora T1 não está aquecendo como esperado!"
+
+msgid "Heated bed not heating as expected!"
+msgstr "A mesa aquecida não está aquecendo como esperado!"
+
+msgid "Chamber not heating as expected!"
+msgstr "A câmara não está aquecendo como esperado!"
+
+msgid "Host error. Please restart!"
+msgstr "Erro no host. Reinicie!"
+
+msgid "X-axis homing error. X-axis sensor not triggered!"
+msgstr "Erro de retorno à origem do eixo X. Sensor do eixo X não acionado!"
+
+msgid "Y-axis homing error. Y-axis sensor not triggered!"
+msgstr "Erro de retorno à origem do eixo Y. Sensor do eixo Y não acionado!"
+
+msgid "Z-axis homing error. Z-axis sensor not triggered!"
+msgstr "Erro de retorno à origem do eixo Z. Sensor do eixo Z não acionado!"
+
+msgid "Extruder temperature < -10!"
+msgstr "Temperatura da extrusora < -10!"
+
+msgid "Heated bed temperature < -10!"
+msgstr "Temperatura da mesa aquecida < -10!"
+
+msgid "Command exceeds queue limit!"
+msgstr "O comando excede o limite da fila!"
+
+msgid "Language initialization failed. Please retry!"
+msgstr "Falha na inicialização do idioma. Tente novamente!"
+
+msgid "USB flash drive read error!"
+msgstr "Erro de leitura do pendrive USB!"
+
+msgid "Real-time video service failure!"
+msgstr "Falha no serviço de vídeo em tempo real!"
+
+msgid "Failed to enable the camera. Please check!"
+msgstr "Falha ao ativar a câmera. Verifique!"
+
+msgid "Insufficient storage space!"
+msgstr "Espaço de armazenamento insuficiente!"
+
+msgid "File copy error!"
+msgstr "Erro ao copiar arquivo!"
+
+msgid "Model download failed!"
+msgstr "Falha no download do modelo!"
+
+msgid "Leveling sensor data cannot be cleared. Please check!"
+msgstr "Os dados do sensor de nivelamento não podem ser apagados. Verifique!"
+
+msgid "Leveling sensor not triggered. Please check!"
+msgstr "Sensor de nivelamento não acionado. Verifique!"
+
+msgid "Leveling sensor triggered early. Please check!"
+msgstr "Sensor de nivelamento acionado antes do tempo. Verifique!"
+
+msgid "Heated bed temperature control error!"
+msgstr "Erro no controle de temperatura da mesa aquecida!"
+
+msgid "Heated bed heating timeout!"
+msgstr "Tempo limite de aquecimento da mesa aquecida excedido!"
+
+msgid "Extruder temperature control error!"
+msgstr "Erro no controle de temperatura da extrusora!"
+
+msgid "Nozzle too low!"
+msgstr "Bico muito baixo!"
+
+msgid "Nozzle too high!"
+msgstr "Bico muito alto!"
+
+msgid "Chamber heating timeout!"
+msgstr "Tempo limite de aquecimento da câmara excedido!"
+
+msgid "Chamber heating failed. Left heating fan speed too low!"
+msgstr ""
+"Falha no aquecimento da câmara. Velocidade da ventoinha de aquecimento "
+"esquerda muito baixa!"
+
+msgid "Chamber heating failed. Right heating fan speed too low!"
+msgstr ""
+"Falha no aquecimento da câmara. Velocidade da ventoinha de aquecimento "
+"direita muito baixa!"
+
+msgid ""
+"Abnormal chamber temperature. Air outlet temperature sensor may be damaged!"
+msgstr ""
+"Temperatura anormal da câmara. O sensor de temperatura da saída de ar pode "
+"estar danificado!"
+
+msgid "Air filter fan speed too low or stopped!"
+msgstr "Velocidade da ventoinha do filtro de ar muito baixa ou parada!"
+
+msgid "Channel 1 feeding timeout!"
+msgstr "Tempo limite de alimentação do canal 1 excedido!"
+
+msgid "Channel 2 feeding timeout!"
+msgstr "Tempo limite de alimentação do canal 2 excedido!"
+
+msgid "Channel 3 feeding timeout!"
+msgstr "Tempo limite de alimentação do canal 3 excedido!"
+
+msgid "Channel 4 feeding timeout!"
+msgstr "Tempo limite de alimentação do canal 4 excedido!"
+
+msgid "Channel 1 retracting timeout!"
+msgstr "Tempo limite de retração do canal 1 excedido!"
+
+msgid "Channel 2 retracting timeout!"
+msgstr "Tempo limite de retração do canal 2 excedido!"
+
+msgid "Channel 3 retracting timeout!"
+msgstr "Tempo limite de retração do canal 3 excedido!"
+
+msgid "Channel 4 retracting timeout!"
+msgstr "Tempo limite de retração do canal 4 excedido!"
+
+msgid "Failed to feed filament to the extruder!"
+msgstr "Falha ao alimentar o filamento na extrusora!"
+
+msgid "IFS odometer roller 1/2/3/4 not moving!"
+msgstr "Rolete do odômetro do IFS 1/2/3/4 não está se movendo!"
+
+msgid "Filament type mismatch!"
+msgstr "Tipo de filamento incompatível!"
+
+msgid "Abnormal leveling data!"
+msgstr "Dados de nivelamento anormais!"
+
+msgid "Z-axis print height exceeded"
+msgstr "Altura de impressão do eixo Z excedida"
+
+msgid "Extruder filament sensor error"
+msgstr "Erro do sensor de filamento da extrusora"
+
+msgid "IFS homing error"
+msgstr "Erro de retorno à origem do IFS"
+
+msgid "Exception in priming_handler, please copy the logs!"
+msgstr "Exceção em priming_handler, copie os registros!"
+
+msgid "Exception in flush_handler, please copy the logs!"
+msgstr "Exceção em flush_handler, copie os registros!"
+
+msgid "Internal error on command, please copy the logs!"
+msgstr "Erro interno no comando, copie os registros!"
+
+msgid "Timing error, please copy the logs!"
+msgstr "Erro de temporização, copie os registros!"
+
+msgid "System restarted, please copy the logs!"
+msgstr "Sistema reiniciado, copie os registros!"
+
+msgid "The \"spi_transfer_response\" cannot be obtained.!"
+msgstr "Não foi possível obter o \"spi_transfer_response\".!"
+
+msgid "Extruder temperature error!"
+msgstr "Erro de temperatura da extrusora!"
+
+msgid "platform temperature error!"
+msgstr "erro de temperatura da plataforma!"
+
+msgctxt "Flashforge"
+msgid "View Guide"
+msgstr "Ver Guia"
+
+msgctxt "Flashforge"
+msgid "Close"
+msgstr "Fechar"
+
+msgctxt "Flashforge"
+msgid "Error"
+msgstr "Erro"
+
+msgctxt "GuideWeb"
+msgid "Loading..."
+msgstr "Carregando..."
+
+msgid "Loading failed. Please try again."
+msgstr "Falha ao carregar. Tente novamente."
+
+msgctxt "Flashforge"
+msgid "Refer & Earn"
+msgstr "Indique e Ganhe"
+
+msgid "Copy Referral Link"
+msgstr "Copiar Link de Indicação"
+
+msgid "Insufficient points"
+msgstr "Pontos insuficientes"
+
+msgid "Generating, please wait..."
+msgstr "Gerando, aguarde..."
+
+msgid "Generation successful!"
+msgstr "Geração concluída com sucesso!"
+
+msgid "You can specify the number of colors for the model."
+msgstr "Você pode especificar o número de cores do modelo."
+
+msgid "AI 3D Model Generator"
+msgstr "Gerador de Modelos 3D com IA"
+
+msgid "Points consumed"
+msgstr "Pontos consumidos"
+
+msgid "Start generating"
+msgstr "Iniciar geração"
+
+msgid "This generation is free"
+msgstr "Esta geração é gratuita"
+
+msgid "Remaining points"
+msgstr "Pontos restantes"
+
+msgid "Image Upload Tips"
+msgstr "Dicas para Envio de Imagens"
+
+msgid "It supports PNG, JPG, JPEG. Images should be no larger than 6MB with a minimum resolution of 128*128."
+msgstr ""
+"Formatos suportados: PNG, JPG, JPEG. As imagens devem ter no máximo 6 MB e "
+"resolução mínima de 128*128."
+
+msgid "Simple background (preferably solid color)"
+msgstr "Fundo simples (de preferência em cor sólida)"
+
+msgid "No text included"
+msgstr "Sem texto"
+
+msgid "Single model"
+msgstr "Modelo único"
+
+msgid "The model should not be too small."
+msgstr "O modelo não deve ser muito pequeno."
+
+msgid "We're currently experiencing high demand. Please wait..."
+msgstr "No momento, estamos com alta demanda. Aguarde..."
+
+msgid "Current queue"
+msgstr "Fila atual"
+
+msgid "Maximum image resolution: 5000*5000"
+msgstr "Resolução máxima da imagem: 5000*5000"
+
+msgid "Minimum image resolution: 128*128"
+msgstr "Resolução mínima da imagem: 128*128"
+
+msgid "Maximum image size: "
+msgstr "Tamanho máximo da imagem: "
+
+msgid "Failed to load image"
+msgstr "Falha ao carregar a imagem"
+
+msgid "A model is currently being generated. Please wait."
+msgstr "Um modelo está sendo gerado no momento. Aguarde."
+
+msgid "Network Error"
+msgstr "Erro de Rede"
+
+msgid "AI Model Generation Failed"
+msgstr "Falha na Geração do Modelo com IA"
+
+msgid "Importing..."
+msgstr "Importando..."
+
+msgid "Not enough points. Please earn more points."
+msgstr "Pontos insuficientes. Ganhe mais pontos."
+
+msgid "Get Now"
+msgstr "Obter Agora"
+
+msgid "Please upload the image."
+msgstr "Por favor, envie a imagem."
+
+msgid "Failed to cancel the task"
+msgstr "Falha ao cancelar a tarefa"
+
+msgid "Export log"
+msgstr "Exportar registro"
+
+msgid "Exporting, please wait"
+msgstr "Exportando, aguarde"
+
+msgctxt "Flashforge"
+msgid "Export successful"
+msgstr "Exportação bem-sucedida"
+
+msgid "Export failed, please try again"
+msgstr "Falha na exportação, tente novamente"
+
+msgid "Text to 3D Model"
+msgstr "Texto para Modelo 3D"
+
+msgid "Image to 3D Model"
+msgstr "Imagem para Modelo 3D"
+
+msgid "Please enter the content you want to generate. We recommend focusing on a single subject. For example: A brown cat sculpture with a curled tail, in a cartoon style"
+msgstr ""
+"Insira o conteúdo que você deseja gerar. Recomendamos focar em um único "
+"objeto. Por exemplo: uma escultura de gato marrom com a cauda enrolada, em "
+"estilo cartoon"
+
+msgid "Image preprocessing"
+msgstr "Pré-processamento de imagem"
+
+msgid "Processing image, please wait"
+msgstr "Processando imagem, aguarde"
+
+msgid "We will preprocess the image to ensure the best AI model generation results"
+msgstr ""
+"Vamos pré-processar a imagem para garantir os melhores resultados na geração "
+"do modelo com IA"
+
+msgid "Please confirm if the image meets your expectations"
+msgstr "Confirme se a imagem atende às suas expectativas"
+
+msgid "Regenerate"
+msgstr "Regenerar"
+
+msgid "This will cost you %d points. Are you sure you want to regenerate?"
+msgstr "Isso custará %d pontos. Tem certeza de que deseja regenerar?"
+
+msgid "What we will do?"
+msgstr "O que faremos?"
+
+msgid "We will preprocess the image, including but not limited to removing the background, reducing complexity, and enhancing colors, to ensure higher-quality model generation results"
+msgstr ""
+"Vamos pré-processar a imagem, incluindo, entre outros, remover o fundo, "
+"reduzir a complexidade e realçar as cores, para garantir resultados de "
+"geração de modelo de maior qualidade"
+
+msgid "Generate without preprocessing"
+msgstr "Gerar sem pré-processamento"
+
+msgid "Generate model"
+msgstr "Gerar modelo"
+
+msgid "Based on our tests, the generation results are excellent. We highly recommend enabling this feature!"
+msgstr ""
+"Com base em nossos testes, os resultados da geração são excelentes. "
+"Recomendamos muito ativar este recurso!"
+
+msgid "Not Now"
+msgstr "Agora Não"
+
+msgid "Point Consumption Rules"
+msgstr "Regras de Consumo de Pontos"
+
+msgid "Generating a model image based on your text, please wait"
+msgstr "Gerando uma imagem do modelo com base no seu texto, aguarde"
+
+msgid "Please select an image to generate a 3D model"
+msgstr "Selecione uma imagem para gerar um modelo 3D"
+
+msgid "Text optimization"
+msgstr "Otimização de texto"
+
+msgid "Generate image"
+msgstr "Gerar imagem"
+
+msgid "Points have been consumed. Are you sure you want to stop this generation?"
+msgstr ""
+"Os pontos já foram consumidos. Tem certeza de que deseja interromper esta "
+"geração?"
+
+msgid "Points"
+msgstr "Pontos"
+
+msgid "Uploaded images must be square (same width and height)."
+msgstr "As imagens enviadas devem ser quadradas (mesma largura e altura)."
+
+msgid "Cannot regenerate. Insufficient points for image or model generation."
+msgstr ""
+"Não é possível regenerar. Pontos insuficientes para gerar imagem ou modelo."
+
+msgid "Please upload your text"
+msgstr "Por favor, insira seu texto"
+
+msgid "You have %d regenerations left for this model generation. Regenerate?"
+msgstr ""
+"Você tem %d regenerações restantes para esta geração de modelo. Regenerar?"
+
+msgid "Not enough regenerations. Cannot regenerate."
+msgstr "Regenerações insuficientes. Não é possível regenerar."
+
+msgid "You've used your free generation. Stop this generation?"
+msgstr "Você já usou sua geração gratuita. Interromper esta geração?"
+
+msgid "No copyright"
+msgstr "Sem direitos autorais"
+
+msgid "Generation failed"
+msgstr "Falha na geração"
+
+msgid "It's expected to take 1-2 minutes."
+msgstr "Deve levar de 1 a 2 minutos."
+
+msgid "It's expected to take less than 1 minute."
+msgstr "Deve levar menos de 1 minuto."
+
+msgid "Print Inspection"
+msgstr "Inspeção de Impressão"
+
+msgid "Extruder & Filament"
+msgstr "Extrusora e Filamento"
+
+msgid "Edit or load filament after selecting an extruder"
+msgstr "Edite ou carregue o filamento após selecionar uma extrusora"
+
+msgid "Temperature & Control"
+msgstr "Temperatura e Controle"
+
+msgid "Free Regenerations Left: %d"
+msgstr "Regenerações Gratuitas Restantes: %d"
+
+msgid "This will use 1 free regeneration. Continue?"
+msgstr "Isso usará 1 regeneração gratuita. Continuar?"
+
+msgid "Device Info"
+msgstr "Informações do Dispositivo"
+
+msgctxt "Flashforge"
+msgid "Submit"
+msgstr "Enviar"
+
+msgid "View Now"
+msgstr "Ver Agora"
+
+msgid "Removed from print list"
+msgstr "Removido da lista de impressão"
+
+msgid "Report submitted"
+msgstr "Denúncia enviada"
+
+msgid "The equipment needs to be updated. Please update the printer versions. The following printer versions require updating to ensure proper operation:"
+msgstr ""
+"O equipamento precisa ser atualizado. Atualize as versões da impressora. As "
+"seguintes versões de impressora precisam ser atualizadas para garantir o "
+"funcionamento correto:"
+
+msgid "Please also upgrade the mobile app to the latest version to ensure its normal use."
+msgstr ""
+"Atualize também o aplicativo móvel para a versão mais recente para garantir "
+"seu funcionamento normal."
+
+msgid "Full Power! Create Now!"
+msgstr "Potência Total! Crie Agora!"
+
+msgid "Select an extruder to edit"
+msgstr "Selecione uma extrusora para editar"
+
+msgid "Silent Mode (50%)"
+msgstr "Modo Silencioso (50%)"
+
+msgid "Standard Mode (100%)"
+msgstr "Modo Padrão (100%)"
+
+msgid "Motion Mode (140%)"
+msgstr "Modo Esportivo (140%)"
+
+msgid "Save tmp zip file"
+msgstr "Salvar arquivo zip temporário"
+
+msgid "Generating local device id"
+msgstr "Gerando ID do dispositivo local"
+
+msgid "Upload Complete"
+msgstr "Envio Concluído"
+
+msgid "Upload Successful"
+msgstr "Envio Bem-sucedido"
+
+msgid "Upload failed"
+msgstr "Falha no envio"
+
+msgid "Email Address"
+msgstr "Endereço de E-mail"
+
+msgid "Email cannot be empty."
+msgstr "O e-mail não pode ficar vazio."
+
+msgid "%s devices require an update. Please upgrade %s to %s or later, then upgrade again to %s or later. Devices with versions below %s will not be able to connect properly."
+msgstr ""
+"Os dispositivos %s precisam de uma atualização. Atualize %s para %s ou "
+"superior e, em seguida, atualize novamente para %s ou superior. Dispositivos "
+"com versões inferiores a %s não conseguirão se conectar corretamente."
+
+msgid "%s devices require an update. Please upgrade %s, and the remaining %d devices to %s or later, then upgrade again to %s or later. Devices with versions below %s will not be able to connect properly."
+msgstr ""
+"Os dispositivos %s precisam de uma atualização. Atualize %s e os %d "
+"dispositivos restantes para %s ou superior e, em seguida, atualize novamente "
+"para %s ou superior. Dispositivos com versões inferiores a %s não "
+"conseguirão se conectar corretamente."
+
+msgid "If you cannot detect the new version, you can actively download it via the following link:"
+msgstr ""
+"Se você não conseguir detectar a nova versão, pode baixá-la manualmente pelo "
+"seguinte link:"
+
+msgid "The printer is not idle"
+msgstr "A impressora não está ociosa"
+
+msgid "Extracting files, please wait..."
+msgstr "Extraindo arquivos, aguarde..."
+
+msgid "Downloading cloud task..."
+msgstr "Baixando tarefa da nuvem..."
+
+msgid "Sending task..."
+msgstr "Enviando tarefa..."
+
+msgid "Cancel slicing?"
+msgstr "Cancelar fatiamento?"
+
+msgid "Cancel Slicing"
+msgstr "Cancelar Fatiamento"
+
+msgid "Cloud task is slicing..."
+msgstr "A tarefa na nuvem está sendo fatiada..."
+
+msgid "Reprint"
+msgstr "Reimprimir"
+
+msgid "Failed. Please try printing again."
+msgstr "Falha. Tente imprimir novamente."
+
+msgid "Cancel queue?"
+msgstr "Cancelar fila?"
+
+msgid "Cancel Queue"
+msgstr "Cancelar Fila"
+
+msgid "Starts slicing and printing once the queue clears."
+msgstr "O fatiamento e a impressão começam assim que a fila for liberada."
+
+msgid "Receiving task..."
+msgstr "Recebendo tarefa..."
+
+msgid "Cloud slicing queued..."
+msgstr "Fatiamento na nuvem na fila..."
+
+msgid "Jobs ahead"
+msgstr "Tarefas à frente"
+
+msgctxt "Flashforge"
+msgid "Mapping"
+msgstr "Mapeamento"
+
+msgctxt "Flashforge"
+msgid "After Mapping"
+msgstr "Após o Mapeamento"
+
+msgctxt "Flashforge"
+msgid "Plate"
+msgstr "Placa"
+
+msgctxt "Flashforge"
+msgid "Original"
+msgstr "Original"
+
+msgid ""
+"Chamber temperature\n"
+"Did you know that Flash Studio supports chamber temperature?"
+msgstr ""
+"Temperatura da câmara\n"
+"Você sabia que o Flash Studio suporta temperatura da câmara?"
+
+msgid ""
+"Calibration\n"
+"Did you know that calibrating your printer can do wonders? Check out our "
+"beloved calibration solution in Flash Studio."
+msgstr ""
+"Calibração\n"
+"Você sabia que calibrar sua impressora pode fazer maravilhas? Confira nossa "
+"amada solução de calibração no Flash Studio."
+
+msgid ""
+"Auxiliary fan\n"
+"Did you know that Flash Studio supports Auxiliary part cooling fan?"
+msgstr ""
+"Ventoinha auxiliar\n"
+"Você sabia que o Flash Studio suporta ventoinha auxiliar de resfriamento de "
+"peças?"
+
+msgid ""
+"Air filtration/Exhaust Fan\n"
+"Did you know that Flash Studio can support Air filtration/Exhaust Fan?"
+msgstr ""
+"Filtragem de ar/Exaustor\n"
+"Você sabia que o Flash Studio pode suportar filtragem de ar/exaustor?"
+
+msgid ""
+"How to use keyboard shortcuts\n"
+"Did you know that Flash Studio offers a wide range of keyboard shortcuts "
+"and 3D scene operations."
+msgstr ""
+"Como usar atalhos de teclado\n"
+"Você sabia que o Flash Studio oferece uma ampla gama de atalhos de teclado e "
+"operações de cena 3D."
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0001-printer-out-"
+"of-range-please-home-again"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0001-printer-out-of"
+"-range-please-home-again"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0002-communication-"
+"with-mcu-interrupted"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0002-communication-"
+"with-mcu-interrupted"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0003-xyze-tmc-"
+"error-gstat"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0003-xyze-tmc-error"
+"-gstat"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0004-xyze-motor-"
+"tmc-chip-communication-error"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0004-xyze-motor-tmc"
+"-chip-communication-error"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0005-mcu-unable-"
+"to-connect"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0005-mcu-unable-to-"
+"connect"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0006-nozzle-"
+"temperature-below-minimum-temperature"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0006-nozzle-tempera"
+"ture-below-minimum-temperature"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0007-extruder-t0-not-"
+"heating-as-expected"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0007-extruder-t0-no"
+"t-heating-as-expected"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0008-extruder-t1-not-"
+"heating-as-expected"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0008-extruder-t1-no"
+"t-heating-as-expected"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0009-heated-bed-"
+"not-heating-as-expected"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0009-heated-bed-not"
+"-heating-as-expected"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0010-chamber-not-"
+"heating-as-expected"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0010-chamber-not-he"
+"ating-as-expected"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0011-host-error-"
+"please-restart"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0011-host-error-ple"
+"ase-restart"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0012-x-axis-"
+"homing-error-x-axis-sensor-not-triggered"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0012-x-axis-homing-"
+"error-x-axis-sensor-not-triggered"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0013-y-axis-"
+"homing-error-y-axis-sensor-not-triggered"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0013-y-axis-homing-"
+"error-y-axis-sensor-not-triggered"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0014-z-axis-"
+"homing-error-z-axis-sensor-not-triggered"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0014-z-axis-homing-"
+"error-z-axis-sensor-not-triggered"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0015-extruder-"
+"temperature-10"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0015-extruder-tempe"
+"rature-10"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0016-heated-bed-"
+"temperature-10"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0016-heated-bed-tem"
+"perature-10"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0017-command-"
+"exceeds-queue-limit"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0017-command-exceed"
+"s-queue-limit"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0018-language-"
+"initialization-failed-please-retry"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0018-language-initi"
+"alization-failed-please-retry"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0019-usb-flash-"
+"drive-read-error"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0019-usb-flash-driv"
+"e-read-error"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0020-real-time-"
+"video-service-failure"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0020-real-time-vide"
+"o-service-failure"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0021-failed-to-"
+"enable-the-camera-please-check"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0021-failed-to-enab"
+"le-the-camera-please-check"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0022-insufficient-"
+"storage-space"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0022-insufficient-s"
+"torage-space"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0028-file-copy-"
+"error"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0028-file-copy-erro"
+"r"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0029-model-"
+"download-failed"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0029-model-download"
+"-failed"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0041-leveling-"
+"sensor-data-cannot-be-cleared-please-check"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0041-leveling-senso"
+"r-data-cannot-be-cleared-please-check"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0042-leveling-"
+"sensor-not-triggered-please-check"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0042-leveling-senso"
+"r-not-triggered-please-check"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0043-leveling-"
+"sensor-triggered-early-please-check"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0043-leveling-senso"
+"r-triggered-early-please-check"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0046-heated-bed-"
+"temperature-control-error"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0046-heated-bed-tem"
+"perature-control-error"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0047-heated-bed-"
+"heating-timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0047-heated-bed-hea"
+"ting-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0048-extruder-"
+"temperature-control-error"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0048-extruder-tempe"
+"rature-control-error"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0075-nozzle-too-"
+"low"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0075-nozzle-too-low"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0076-nozzle-too-"
+"high"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0076-nozzle-too-hig"
+"h"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0077-chamber-"
+"heating-timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0077-chamber-heatin"
+"g-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0078-chamber-"
+"heating-failed-left-heating-fan-speed-too-low"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0078-chamber-heatin"
+"g-failed-left-heating-fan-speed-too-low"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0079-chamber-"
+"heating-failed-right-heating-fan-speed-too-low"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0079-chamber-heatin"
+"g-failed-right-heating-fan-speed-too-low"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0080-abnormal-"
+"chamber-temperature-air-outlet-temperature-sensor-may-be-damaged"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0080-abnormal-chamb"
+"er-temperature-air-outlet-temperature-sensor-may-be-damaged"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0083-air-filter-"
+"fan-speed-too-low-or-stopped"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0083-air-filter-fan"
+"-speed-too-low-or-stopped"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0100-channel-1-feeding-"
+"timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0100-channel-1-feed"
+"ing-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0101-channel-2-feeding-"
+"timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0101-channel-2-feed"
+"ing-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0102-channel-3-feeding-"
+"timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0102-channel-3-feed"
+"ing-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0103-channel-4-feeding-"
+"timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0103-channel-4-feed"
+"ing-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0104-channel-1-retracting-"
+"timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0104-channel-1-retr"
+"acting-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0105-channel-2-retracting-"
+"timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0105-channel-2-retr"
+"acting-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0106-channel-3-retracting-"
+"timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0106-channel-3-retr"
+"acting-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0107-channel-4-retracting-"
+"timeout"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0107-channel-4-retr"
+"acting-timeout"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0108-failed-to-"
+"feed-filament-to-the-extruder"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0108-failed-to-feed"
+"-filament-to-the-extruder"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0109-ifs-odometer-"
+"roller-1234-not-moving"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0109-ifs-odometer-r"
+"oller-1234-not-moving"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0110-filament-"
+"type-mismatch"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0110-filament-type-"
+"mismatch"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0111-abnormal-"
+"leveling-data"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0111-abnormal-level"
+"ing-data"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0112-leveling-"
+"triggered-early"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0112-leveling-trigg"
+"ered-early"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0113-filament-is-"
+"detected-in-the-extruder-please-check-the-feeding-position-and-clean-it-"
+"manually-or-check-the-condition-of-the-nozzle-sensor"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0113-filament-is-de"
+"tected-in-the-extruder-please-check-the-feeding-position-and-clean-it-manuall"
+"y-or-check-the-condition-of-the-nozzle-sensor"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0114-ifs-homing-"
+"error"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0114-ifs-homing-err"
+"or"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0115-the-laser-"
+"radar-has-failed-to-focus-please-check-the-laser-radar"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0115-the-laser-rada"
+"r-has-failed-to-focus-please-check-the-laser-radar"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0116-exception-in-"
+"priming_handler-please-copy-the-logs"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0116-exception-in-p"
+"riming_handler-please-copy-the-logs"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0117-exception-in-"
+"flush_handler-please-copy-the-logs"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0117-exception-in-f"
+"lush_handler-please-copy-the-logs"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0118-internal-"
+"error-on-command-please-copy-the-logs"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0118-internal-error"
+"-on-command-please-copy-the-logs"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0119-timing-error-"
+"please-copy-the-logs"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0119-timing-error-p"
+"lease-copy-the-logs"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0120-system-"
+"restarted-please-copy-the-logs"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0120-system-restart"
+"ed-please-copy-the-logs"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0121-the-"
+"spi_transfer_response-cannot-be-obtained"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0121-the-spi_transf"
+"er_response-cannot-be-obtained"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0122-extruder-"
+"temperature-error"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0122-extruder-tempe"
+"rature-error"
+
+msgid ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0123-platform-"
+"temperature-error"
+msgstr ""
+"https://wiki.flashforge.com/en/ad5x/error_code_list_ad5x#e0123-platform-tempe"
+"rature-error"
+
+msgid "Dithering cadence height A"
+msgstr "Altura de cadência de pontilhamento A"
+
+msgid ""
+"Layer height contribution of component A for dithering virtual filaments. Set to 0 to use normal 1-layer A / 1-layer B alternation.\n"
+"\n"
+"Detailed mixed filament setting explanations will be published once the project wiki is available."
+msgstr ""
+"Contribuição de altura de camada do componente A para os filamentos virtuais "
+"de pontilhamento. Defina como 0 para usar a alternância normal de 1 camada A "
+"/ 1 camada B.\n"
+"\n"
+"Explicações detalhadas das configurações de filamento misto serão publicadas "
+"assim que a wiki do projeto estiver disponível."
+
+msgid "Dithering cadence height B"
+msgstr "Altura de cadência de pontilhamento B"
+
+msgid ""
+"Layer height contribution of component B for dithering virtual filaments. Set to 0 to use normal 1-layer A / 1-layer B alternation.\n"
+"\n"
+"Detailed mixed filament setting explanations will be published once the project wiki is available."
+msgstr ""
+"Contribuição de altura de camada do componente B para os filamentos virtuais "
+"de pontilhamento. Defina como 0 para usar a alternância normal de 1 camada A "
+"/ 1 camada B.\n"
+"\n"
+"Explicações detalhadas das configurações de filamento misto serão publicadas "
+"assim que a wiki do projeto estiver disponível."
+
+msgid "Height-weighted cadence"
+msgstr "Cadência ponderada por altura"
+
+msgid ""
+"Enable height-weighted cadence for mixed filaments. Limitation: only one height-weighted mixed color should be present at a given Z plane, because independent per-color layer heights are not supported and the resulting layer height applies to the whole plane. When disabled, layer-cycle cadence is used.\n"
+"\n"
+"Detailed mixed filament setting explanations will be published once the project wiki is available."
+msgstr ""
+"Ativa a cadência ponderada por altura para filamentos mistos. Limitação: "
+"apenas uma cor mista ponderada por altura deve estar presente em um mesmo "
+"plano Z, pois alturas de camada independentes por cor não são suportadas e a "
+"altura de camada resultante se aplica a todo o plano. Quando desativada, é "
+"usada a cadência por ciclo de camadas.\n"
+"\n"
+"Explicações detalhadas das configurações de filamento misto serão publicadas "
+"assim que a wiki do projeto estiver disponível."
+
+msgid "Local-Z lower height bound"
+msgstr "Limite inferior de altura Local-Z"
+
+msgid ""
+"Lower bound used when Local-Z mixed-filament dithering chooses per-color sublayer heights.\n"
+"\n"
+"Smaller values let Local-Z use thinner sublayers for a color when needed.\n"
+"\n"
+"Detailed mixed filament setting explanations will be published once the project wiki is available."
+msgstr ""
+"Limite inferior usado quando o pontilhamento Local-Z de filamento misto "
+"escolhe as alturas de subcamada por cor.\n"
+"\n"
+"Valores menores permitem que o Local-Z use subcamadas mais finas para uma "
+"cor quando necessário.\n"
+"\n"
+"Explicações detalhadas das configurações de filamento misto serão publicadas "
+"assim que a wiki do projeto estiver disponível."
+
+msgid "Local-Z upper height bound"
+msgstr "Limite superior de altura Local-Z"
+
+msgid ""
+"Upper bound used when Local-Z mixed-filament dithering chooses per-color sublayer heights.\n"
+"\n"
+"Larger values let Local-Z use thicker sublayers for a color when needed.\n"
+"\n"
+"Detailed mixed filament setting explanations will be published once the project wiki is available."
+msgstr ""
+"Limite superior usado quando o pontilhamento Local-Z de filamento misto "
+"escolhe as alturas de subcamada por cor.\n"
+"\n"
+"Valores maiores permitem que o Local-Z use subcamadas mais grossas para uma "
+"cor quando necessário.\n"
+"\n"
+"Explicações detalhadas das configurações de filamento misto serão publicadas "
+"assim que a wiki do projeto estiver disponível."
+
+msgid "Advanced dithering"
+msgstr "Pontilhamento avançado"
+
+msgid ""
+"Distribute mixed filament layer-cycle cadence using an advanced ordered dithering pattern instead of a simple contiguous A-then-B run. This can reduce visible striping for some hues.\n"
+"\n"
+"This is an even more experimental mode and the perceived color may differ from normal dithering for the same filament pair and ratio.\n"
+"\n"
+"Detailed mixed filament setting explanations will be published once the project wiki is available."
+msgstr ""
+"Distribui a cadência por ciclo de camadas do filamento misto usando um "
+"padrão avançado de pontilhamento ordenado em vez de uma sequência contínua "
+"simples de A seguido de B. Isso pode reduzir listras visíveis em alguns "
+"tons.\n"
+"\n"
+"Este é um modo ainda mais experimental, e a cor percebida pode diferir do "
+"pontilhamento normal para o mesmo par de filamentos e a mesma proporção.\n"
+"\n"
+"Explicações detalhadas das configurações de filamento misto serão publicadas "
+"assim que a wiki do projeto estiver disponível."
+
+msgid "Enable mixed filament bias"
+msgstr "Ativar viés do filamento misto"
+
+msgid ""
+"Show and apply the per-row mixed filament Bias control.\n"
+"\n"
+"When enabled, the selected filament in a mixed pair is recessed slightly so the other component becomes more visible.\n"
+"\n"
+"Bias is ignored for grouped wall patterns, same-layer pointillisme, and Local Z dithering."
+msgstr ""
+"Exibe e aplica o controle de Viés por linha do filamento misto.\n"
+"\n"
+"Quando ativado, o filamento selecionado em um par misto fica ligeiramente "
+"recuado para que o outro componente fique mais visível.\n"
+"\n"
+"O viés é ignorado em padrões de parede agrupados, pontilhismo na mesma "
+"camada e pontilhamento Local Z."
+
+msgid "Selective Expansion contraction"
+msgstr "Expansão/contração seletiva"
+
+msgid ""
+"XY offset applied to mixed-filament painted regions before region assignment.\n"
+"\n"
+"Positive values contract the mixed zone inward. Negative values expand it outward.\n"
+"\n"
+"This applies to mixed filament usage in layer cadence, height cadence, same-layer pointillisme, and local Z dithering."
+msgstr ""
+"Deslocamento XY aplicado às regiões pintadas com filamento misto antes da "
+"atribuição de regiões.\n"
+"\n"
+"Valores positivos contraem a zona mista para dentro. Valores negativos a "
+"expandem para fora.\n"
+"\n"
+"Isso se aplica ao uso de filamento misto em cadência de camadas, cadência de "
+"altura, pontilhismo na mesma camada e pontilhamento local Z."
+
+msgid "Collapse same-color mixed regions"
+msgstr "Mesclar regiões mistas da mesma cor"
+
+msgid ""
+"Merge ordinary mixed-filament painted regions into a single area when they resolve to the same physical filament on a layer.\n"
+"\n"
+"This improves continuity for adjacent same-color areas. Local Z dithering turns this off automatically when enabled, but you may turn it back on manually.\n"
+"\n"
+"Experimental with Local Z dithering."
+msgstr ""
+"Mescla as regiões comuns pintadas com filamento misto em uma única área "
+"quando elas resultam no mesmo filamento físico em uma camada.\n"
+"\n"
+"Isso melhora a continuidade de áreas adjacentes da mesma cor. O "
+"pontilhamento Local Z desativa esta opção automaticamente quando ativado, "
+"mas você pode reativá-la manualmente.\n"
+"\n"
+"Experimental com o pontilhamento Local Z."
+
+msgid "Mixed filament custom definitions"
+msgstr "Definições personalizadas de filamento misto"
+
+msgid ""
+"Serialized custom mixed filament rows.\n"
+"\n"
+"Detailed mixed filament setting explanations will be published once the project wiki is available."
+msgstr ""
+"Linhas personalizadas de filamento misto serializadas.\n"
+"\n"
+"Explicações detalhadas das configurações de filamento misto serão publicadas "
+"assim que a wiki do projeto estiver disponível."
+
+msgid "Pointillisme pixel size"
+msgstr "Tamanho do pixel do pontilhismo"
+
+msgid ""
+"Length of one pointillisme segment along an extrusion path for same-layer pointillisme mode. Set to 0 to use automatic nozzle-based sizing.\n"
+"\n"
+"Warning: Same-layer pointillisme is extremely experimental and may produce unusable results."
+msgstr ""
+"Comprimento de um segmento de pontilhismo ao longo de um caminho de extrusão "
+"no modo de pontilhismo na mesma camada. Defina como 0 para usar o "
+"dimensionamento automático baseado no bico.\n"
+"\n"
+"Aviso: o pontilhismo na mesma camada é extremamente experimental e pode "
+"produzir resultados inutilizáveis."
+
+msgid "Pointillisme line gap"
+msgstr "Espaçamento entre linhas do pontilhismo"
+
+msgid ""
+"Optional non-extruded spacing between adjacent pointillisme segments. Increase carefully to improve separation and print quality.\n"
+"\n"
+"Warning: Same-layer pointillisme is extremely experimental and may produce unusable results."
+msgstr ""
+"Espaçamento opcional sem extrusão entre segmentos de pontilhismo adjacentes. "
+"Aumente com cuidado para melhorar a separação e a qualidade de impressão.\n"
+"\n"
+"Aviso: o pontilhismo na mesma camada é extremamente experimental e pode "
+"produzir resultados inutilizáveis."
+
+msgid "Dithering Z step size"
+msgstr "Tamanho do passo Z do pontilhamento"
+
+msgid ""
+"Layer height used in Z zones painted with dithering (mixed virtual filaments). Set to 0 to keep normal layer height in those zones.\n"
+"\n"
+"Detailed mixed filament setting explanations will be published once the project wiki is available."
+msgstr ""
+"Altura da camada usada nas zonas Z pintadas com pontilhamento (filamentos "
+"virtuais mistos). Defina como 0 para manter a altura de camada normal nessas "
+"zonas.\n"
+"\n"
+"Explicações detalhadas das configurações de filamento misto serão publicadas "
+"assim que a wiki do projeto estiver disponível."
+
+msgid "Local Z dithering mode"
+msgstr "Modo de pontilhamento Local Z"
+
+msgid ""
+"Use Variable Layers for Color Blending\n"
+"\n"
+"Blend colors by varying layer heights instead of using a fixed ratio of equal-height layers. This only affects blended color zones; non-blended areas keep their nominal layer height and cadence when possible.\n"
+"\n"
+"This setting increases color blending smoothness by splitting each blended layer according to the blend ratio. For example, a 66/33 blend at 0.12 mm layer height will print as one 0.08 mm layer and one 0.04 mm layer. At 0.20 mm layer height, a 75/25 blend will print as one 0.15 mm layer and one 0.05 mm layer."
+msgstr ""
+"Usar Camadas Variáveis para Mistura de Cores\n"
+"\n"
+"Mistura as cores variando as alturas das camadas em vez de usar uma "
+"proporção fixa de camadas de mesma altura. Isso afeta apenas as zonas de "
+"cores misturadas; as áreas não misturadas mantêm sua altura de camada "
+"nominal e sua cadência sempre que possível.\n"
+"\n"
+"Esta configuração aumenta a suavidade da mistura de cores dividindo cada "
+"camada misturada de acordo com a proporção da mistura. Por exemplo, uma "
+"mistura 66/33 com altura de camada de 0,12 mm será impressa como uma camada "
+"de 0,08 mm e uma camada de 0,04 mm. Com altura de camada de 0,20 mm, uma "
+"mistura 75/25 será impressa como uma camada de 0,15 mm e uma camada de 0,05 "
+"mm."
+
+msgid "Apply Local-Z to whole mixed objects"
+msgstr "Aplicar Local-Z a objetos mistos inteiros"
+
+msgid ""
+"Experimental. Extend Local-Z dithering beyond painted mixed zones so mixed wall regions can use Local-Z across the whole object.\n"
+"\n"
+"This also lets Local-Z continue through default mixed walls around painted areas instead of limiting the effect strictly to painted masks."
+msgstr ""
+"Experimental. Estende o pontilhamento Local-Z além das zonas mistas pintadas "
+"para que as regiões de parede mistas possam usar Local-Z em todo o objeto.\n"
+"\n"
+"Isso também permite que o Local-Z continue pelas paredes mistas padrão ao "
+"redor das áreas pintadas, em vez de limitar o efeito estritamente às "
+"máscaras pintadas."
+
+msgid "Use direct multicolor Local-Z solver"
+msgstr "Usar solucionador Local-Z multicolor direto"
+
+msgid ""
+"Experimental. For mixed rows with 3 or more physical filaments, allocate Local-Z sublayers directly across all components with carry-over error between layers instead of collapsing them into pair cadence.\n"
+"\n"
+"This can reduce visible banding in multicolor Local-Z blends at the cost of more toolchanges. It is ignored when explicit Local-Z A/B heights are set."
+msgstr ""
+"Experimental. Para linhas de mistura com 3 ou mais filamentos físicos, "
+"distribui as subcamadas Local-Z diretamente entre todos os componentes, "
+"transportando o erro residual entre as camadas, em vez de reduzi-las a uma "
+"cadência por pares.\n"
+"\n"
+"Isso pode reduzir as faixas visíveis em misturas Local-Z multicolor, ao "
+"custo de mais trocas de ferramenta. É ignorado quando alturas Local-Z A/B "
+"explícitas estão definidas."
+
+msgid "Use step size in painted zones only"
+msgstr "Usar tamanho do passo apenas nas zonas pintadas"
+
+msgid ""
+"When enabled, dithering Z step size is applied only where mixed filament is painted. Unpainted zones keep their original layer height.\n"
+"\n"
+"Detailed mixed filament setting explanations will be published once the project wiki is available."
+msgstr ""
+"Quando ativado, o tamanho do passo Z do pontilhamento é aplicado apenas onde "
+"o filamento misto foi pintado. As zonas não pintadas mantêm sua altura de "
+"camada original.\n"
+"\n"
+"Explicações detalhadas das configurações de filamento misto serão publicadas "
+"assim que a wiki do projeto estiver disponível."
+
+msgid "Local-Z mini wipe lines"
+msgstr "Minilinhas de purga Local-Z"
+
+msgid "Mixed filaments are unreliable on a single-extruder printer."
+msgstr ""
+"Filamentos mistos não são confiáveis em uma impressora de extrusora única."
+
+msgid "Mixed Filament %d"
+msgstr "Filamento Misto %d"
+
+msgid "Add Color"
+msgstr "Adicionar Cor"
+
+msgid "Hex"
+msgstr "Hex"
+
+msgid "Requested"
+msgstr "Solicitado"
+
+msgid "Creates"
+msgstr "Cria"
+
+msgid "Exact preset mixes"
+msgstr "Misturas predefinidas exatas"
+
+msgid "Matching closest supported mix..."
+msgstr "Buscando a mistura compatível mais próxima..."
+
+msgid "Calculating closest supported mix..."
+msgstr "Calculando a mistura compatível mais próxima..."
+
+msgid "%d%% min"
+msgstr "%d%% mín"
+
+msgid "Use a valid hex color like #00FF88."
+msgstr "Use uma cor hexadecimal válida, como #00FF88."
+
+msgid "No supported 2-color, 3-color, or 4-color recipe found."
+msgstr "Nenhuma receita compatível de 2, 3 ou 4 cores foi encontrada."
+
+msgid "Matching %s..."
+msgstr "Buscando correspondência para %s..."
+
+msgid "Requested %s, closest recipe delta: %.2f"
+msgstr "Solicitado %s, delta da receita mais próxima: %.2f"
+
+msgid "Unable to create a color mix from the current physical filament colors within the selected range."
+msgstr ""
+"Não é possível criar uma mistura de cores a partir das cores atuais dos "
+"filamentos físicos dentro da faixa selecionada."
+
+msgid "Local-Z breakdown: manual pattern rows do not use pair decomposition."
+msgstr ""
+"Detalhamento Local-Z: as linhas de padrão manual não usam decomposição por "
+"pares."
+
+msgid "Local-Z breakdown: same-layer mode does not use local-Z pair decomposition."
+msgstr ""
+"Detalhamento Local-Z: o modo de mesma camada não usa decomposição por pares "
+"local-Z."
+
+msgid "Local-Z direct multicolor solver: %s"
+msgstr "Solucionador Local-Z multicolor direto: %s"
+
+msgid "Local-Z direct multicolor solver: F<n> <percent>%, ..."
+msgstr "Solucionador Local-Z multicolor direto: F<n> <percent>%, ..."
+
+msgid ""
+"Carry-over error is distributed directly across all %d components instead of collapsing them into pair cadence."
+msgstr ""
+"O erro residual é distribuído diretamente entre todos os %d componentes, em "
+"vez de reduzi-los a uma cadência por pares."
+
+msgid ""
+"Carry-over error is distributed directly across all <count> components instead of collapsing them into pair cadence."
+msgstr ""
+"O erro residual é distribuído diretamente entre todos os <count> "
+"componentes, em vez de reduzi-los a uma cadência por pares."
+
+msgid "Effective Local-Z cap: up to %d sublayers per nominal layer."
+msgstr "Limite efetivo do Local-Z: até %d subcamadas por camada nominal."
+
+msgid "Effective Local-Z cap: up to <count> sublayers per nominal layer."
+msgstr "Limite efetivo do Local-Z: até <count> subcamadas por camada nominal."
+
+msgid "Local-Z layer cadence: %s."
+msgstr "Cadência de camadas Local-Z: %s."
+
+msgid "Local-Z layer cadence: <pair cadence summary>."
+msgstr "Cadência de camadas Local-Z: <pair cadence summary>."
+
+msgid "Pair splits: %s."
+msgstr "Divisões por par: %s."
+
+msgid "Pair splits: <pair split summary>."
+msgstr "Divisões por par: <pair split summary>."
+
+msgid "Saved row limit will apply when Local-Z dithering mode is enabled in print settings."
+msgstr ""
+"O limite salvo da linha será aplicado quando o modo de pontilhamento Local-Z "
+"estiver ativado nas configurações de impressão."
+
+msgid "Effective Local-Z stack: %d sublayers over %d pair layers."
+msgstr "Pilha Local-Z efetiva: %d subcamadas em %d camadas de pares."
+
+msgid "Effective Local-Z stack: <count> sublayers over <count> pair layers."
+msgstr "Pilha Local-Z efetiva: <count> subcamadas em <count> camadas de pares."
+
+msgid "Effective Local-Z stack: %d sublayers over %d pair layers (uncapped %d)."
+msgstr ""
+"Pilha Local-Z efetiva: %d subcamadas em %d camadas de pares (%d sem limite)."
+
+msgid "Effective Local-Z stack: <count> sublayers over <count> pair layers (uncapped <count>)."
+msgstr ""
+"Pilha Local-Z efetiva: <count> subcamadas em <count> camadas de pares "
+"(<count> sem limite)."
+
+msgid "Local-Z pair split: requested F%u/F%u %d/%d."
+msgstr "Divisão do par Local-Z: solicitado F%u/F%u %d/%d."
+
+msgid "Local-Z pair split: requested F<a>/F<b> <percent>/<percent>."
+msgstr "Divisão do par Local-Z: solicitado F<a>/F<b> <percent>/<percent>."
+
+msgid "Local-Z pair split: requested F%u/F%u %d/%d, effective %d/%d over %d sublayers."
+msgstr ""
+"Divisão do par Local-Z: solicitado F%u/F%u %d/%d, efetivo %d/%d em %d "
+"subcamadas."
+
+msgid ""
+"Local-Z pair split: requested F<a>/F<b> <percent>/<percent>, effective <percent>/<percent> over <count> sublayers."
+msgstr ""
+"Divisão do par Local-Z: solicitado F<a>/F<b> <percent>/<percent>, efetivo "
+"<percent>/<percent> em <count> subcamadas."
+
+msgid "Local-Z breakdown: unavailable."
+msgstr "Detalhamento Local-Z: indisponível."
+
+msgid "Click to choose a physical filament color"
+msgstr "Clique para escolher a cor de um filamento físico"
+
+msgid "Append filament %d to pattern"
+msgstr "Acrescentar o filamento %d ao padrão"
+
+msgid "Bias"
+msgstr "Viés"
+
+msgid "Limit Local-Z"
+msgstr "Limitar Local-Z"
+
+msgid "Max sublayers"
+msgstr "Máximo de subcamadas"
+
+msgid ""
+"No other consumables of the same type are available for mixing. Please add consumables of the same type."
+msgstr ""
+"Não há outros consumíveis do mesmo tipo disponíveis para mistura. Por favor, "
+"adicione consumíveis do mesmo tipo."
+
+msgid "Consumable types are inconsistent. Please add consumables of the same type."
+msgstr ""
+"Os tipos de consumível são inconsistentes. Por favor, adicione consumíveis "
+"do mesmo tipo."
+
+msgid "%d-color layer cycle"
+msgstr "Ciclo de camadas de %d cores"
+
+msgid "%d%%/%d%%"
+msgstr "%d%%/%d%%"
+
+msgid "Simple %d%%/%d%%"
+msgstr "Simples %d%%/%d%%"
+
+msgid "None (Selected)"
+msgstr "Nenhum (Selecionado)"
+
+msgid "F%d (Selected)"
+msgstr "F%d (Selecionado)"
+
+msgid "F<n> (Selected)"
+msgstr "F<n> (Selecionado)"
+
+msgid "Click to edit"
+msgstr "Clique para editar"
+
+msgid "Gradient Mix Weights"
+msgstr "Pesos da Mistura em Degradê"
+
+msgid "Mixed Filaments"
+msgstr "Filamentos Mistos"
+
+msgid "Add Pattern"
+msgstr "Adicionar Padrão"
+
+msgid "Remove last mixed filament"
+msgstr "Remover o último filamento misto"
+
+msgid "Add mixed filament"
+msgstr "Adicionar filamento misto"
+
+msgid "Confirm merge"
+msgstr "Confirmar mesclagem"
+
+msgid "No mixed filaments yet. Use Add to create one."
+msgstr "Ainda não há filamentos mistos. Use Adicionar para criar um."
+
+msgid "(Pattern)"
+msgstr "(Padrão)"
+
+msgid "Drag to reorder mixed filaments in this panel."
+msgstr "Arraste para reordenar os filamentos mistos neste painel."
+
+msgid "Edit mixed filament"
+msgstr "Editar filamento misto"
+
+msgid ""
+"Number of purge lines reserved for each runtime Local-Z wipe tower toolchange. Higher values improve cleanup but increase tower depth. Only used when Local-Z dithering and the prime tower are enabled."
+msgstr ""
+"Número de linhas de purga reservadas para cada troca de ferramenta na torre "
+"de purga Local-Z durante a execução. Valores mais altos melhoram a limpeza, "
+"mas aumentam a profundidade da torre. Usado apenas quando o pontilhamento "
+"Local-Z e a torre de purga estão ativados."
+
+msgid "Using variable layer height together with Local-Z dithering may result in poor color mixing quality."
+msgstr ""
+"Usar altura de camada variável junto com o pontilhamento Local-Z pode "
+"resultar em uma mistura de cores de baixa qualidade."
+
+msgid ""
+"Pick from the current filament gamut. The dialog previews the closest 2-color, 3-color, or 4-color FilamentMixer recipe before it is added."
+msgstr ""
+"Escolha a partir da gama atual de filamentos. A caixa de diálogo mostra uma "
+"prévia da receita FilamentMixer de 2, 3 ou 4 cores mais próxima antes de "
+"adicioná-la."
+
+msgid "Enter a hex color like #00FF88. The picker will snap to the closest supported FilamentMixer color."
+msgstr ""
+"Digite uma cor hexadecimal como #00FF88. O seletor se ajustará à cor "
+"FilamentMixer compatível mais próxima."
+
+msgid "Classic color picker. The result will snap to the closest supported FilamentMixer color."
+msgstr ""
+"Seletor de cores clássico. O resultado se ajustará à cor FilamentMixer "
+"compatível mais próxima."
+
+msgid "Minimum percent for each participating color. Higher values block highly skewed mixes."
+msgstr ""
+"Porcentagem mínima para cada cor participante. Valores mais altos bloqueiam "
+"misturas muito desequilibradas."
+
+msgid "Consumable types in the current mixing scheme are inconsistent. Please select another mixing scheme."
+msgstr ""
+"Os tipos de consumível no esquema de mistura atual são inconsistentes. Por "
+"favor, selecione outro esquema de mistura."
+
+msgid ""
+"Manual repeating pattern. Use physical filament IDs 1..9. Use commas to define deeper perimeter patterns, for example 12,21. Example: 1/1/1/1/2/2/2/2, 12,21, or 1/2/3/4."
+msgstr ""
+"Padrão de repetição manual. Use os IDs de filamento físico 1..9. Use "
+"vírgulas para definir padrões de perímetro mais profundos, por exemplo "
+"12,21. Exemplo: 1/1/1/1/2/2/2/2, 12,21 ou 1/2/3/4."
+
+msgid ""
+"Positive bias recesses the second filament in the pair; negative bias recesses the first filament.\n"
+"\n"
+"The color chip shows which filament the current value affects.\n"
+"\n"
+"Grouped wall patterns and Local-Z dithering ignore it."
+msgstr ""
+"Um viés positivo recua o segundo filamento do par; um viés negativo recua o "
+"primeiro filamento.\n"
+"\n"
+"A amostra de cor mostra qual filamento é afetado pelo valor atual.\n"
+"\n"
+"Os padrões de parede agrupados e o pontilhamento Local-Z o ignoram."
+
+msgid ""
+"Store a per-color Local-Z cadence cap. It applies when Local-Z dithering mode is enabled in print settings."
+msgstr ""
+"Armazena um limite de cadência Local-Z por cor. Ele é aplicado quando o modo "
+"de pontilhamento Local-Z está ativado nas configurações de impressão."
+
+msgid "Maximum number of Local-Z sublayers this color may use before its cadence repeats."
+msgstr ""
+"Número máximo de subcamadas Local-Z que esta cor pode usar antes que sua "
+"cadência se repita."
+
+msgid "Pick a point in the gradient map to control multi-filament mix."
+msgstr ""
+"Escolha um ponto no mapa de degradê para controlar a mistura de vários "
+"filamentos."
+
+msgid "Unable to create a color match from the current physical filament colors."
+msgstr ""
+"Não é possível criar uma correspondência de cor a partir das cores atuais "
+"dos filamentos físicos."
+
+msgid "Merging will remove this physical filament and may invalidate the mixed filament. Continue?"
+msgstr ""
+"Mesclar removerá este filamento físico e poderá invalidar o filamento misto. "
+"Continuar?"
+
+msgid "(Filament %u + Filament %u)"
+msgstr "(Filamento %u + Filamento %u)"
+
+msgid "(Filament <a> + Filament <b>)"
+msgstr "(Filamento <a> + Filamento <b>)"
+
+msgid "(F%u + F%u)"
+msgstr "(F%u + F%u)"
+
+msgid "(F<a> + F<b>)"
+msgstr "(F<a> + F<b>)"
+
+msgid "Expert settings"
+msgstr "Definições especializadas"
+
+msgid "Simple settings"
+msgstr "Definições simples"
+
+msgid "Cycle settings visibility"
+msgstr "Alternar visibilidade das configurações"
+
+msgid "C5 or C5P Not Connected"
+msgstr "C5 ou C5P Não Conectado"
+
+msgid "Smart Remapping"
+msgstr "Remapeamento Inteligente"
+
+msgid "Hardware Mapping"
+msgstr "Mapeamento por Hardware"
+
+msgid "Filament Info Synced Successfully"
+msgstr "Informações do Filamento Sincronizadas com Sucesso"
+
+msgid "Filament Info Sync Failed"
+msgstr "Falha ao Sincronizar as Informações do Filamento"
+
+msgid "Issue Feedback"
+msgstr "Relato de Problema"
+
+msgid "Feature Request"
+msgstr "Solicitação de Recurso"
+
+msgid "The feedback has been received and will be processed as soon as possible."
+msgstr "O feedback foi recebido e será processado o mais rápido possível."
+
+msgid "The feedback has been received."
+msgstr "O feedback foi recebido."
+
+msgid "This will prevent data from being transmitted to cloud services. Users who only utilize local network functionality can safely enable this option."
+msgstr ""
+"Isso impedirá que dados sejam transmitidos para serviços de nuvem. Usuários "
+"que utilizam apenas as funcionalidades de rede local podem ativar esta opção "
+"com segurança."
+
+msgid "Repairing polygon soup"
+msgstr "Reparando dados de polígonos"
+
+msgid "Orienting polygon soup"
+msgstr "Orientando dados de polígonos"
+
+msgid "Converting to mesh"
+msgstr "Convertendo em malha"
+
+msgid "Repairing mesh boundaries"
+msgstr "Reparando os contornos da malha"
+
+msgid "Finalizing repaired mesh"
+msgstr "Finalizando a malha reparada"
+
+msgid "Remapping repaired mesh colors"
+msgstr "Remapeando as cores da malha reparada"
+
+msgid "%lld minutes"
+msgstr "%lld minutos"
+
+msgid "%lld hours %lld minutes"
+msgstr "%lld horas %lld minutos"
+
+msgid "The multicolor filament limit has been reached. Reopen the project and try again."
+msgstr ""
+"O limite de filamentos multicolor foi atingido. Reabra o projeto e tente "
+"novamente."
+
+msgid ""
+"Do you want to synchronize your personal presets with FlashForge Cloud?\n"
+"It contains the following information:\n"
+"1. The Process presets\n"
+"2. The Filament presets\n"
+"3. The Printer presets"
+msgstr ""
+"Você deseja sincronizar suas predefinições pessoais com a FlashForge Cloud?\n"
+"Isso inclui as seguintes informações:\n"
+"1. As predefinições de Processo\n"
+"2. As predefinições de Filamento\n"
+"3. As predefinições de Impressora"
+
+msgid "To help us identify and resolve your issue more quickly, we recommend uploading your device and app logs. The logs are used solely for troubleshooting and will not collect any of your personal information."
+msgstr ""
+"Para nos ajudar a identificar e resolver seu problema mais rapidamente, "
+"recomendamos enviar os registros do dispositivo e do aplicativo. Os "
+"registros são usados exclusivamente para a solução de problemas e não "
+"coletam nenhuma informação pessoal sua."
+
+msgid "orca software Logs"
+msgstr "Registros do fatiador"
+
+msgid "orca software Operation Logs"
+msgstr "Registros de operação do fatiador"
+
+msgid "App Logs"
+msgstr "Registros do Aplicativo"
+
+msgid "App Operation Logs"
+msgstr "Registros de Operação do Aplicativo"
+
+msgid "Device Logs"
+msgstr "Registros do Dispositivo"
+
+msgid "Device Operation Logs"
+msgstr "Registros de Operação do Dispositivo"
+
+msgid "Select a Device"
+msgstr "Selecione um Dispositivo"
+
+msgid "{device} device is currently offline, so we are unable to retrieve the device logs at this time. You can still submit feedback. Once the device is back online, you can submit feedback again or go to Settings > Upload Firmware Log to upload the device logs."
+msgstr ""
+"O dispositivo {device} está offline no momento, por isso não é possível "
+"obter os registros do dispositivo agora. Você ainda pode enviar o feedback. "
+"Quando o dispositivo voltar a ficar online, você poderá enviar o feedback "
+"novamente ou acessar Configurações > Enviar Registro do Firmware para enviar "
+"os registros do dispositivo."
+
+msgid "Slice Log"
+msgstr "Registro de Fatiamento"
+
+msgid "App Log"
+msgstr "Registro do Aplicativo"
+
+msgid "Device Log"
+msgstr "Registro do Dispositivo"
+
+msgid "The current device is offline, so we are unable to retrieve the device logs at this time. You can still submit feedback. Once the device is back online, you can submit feedback again or go to Settings > Upload Firmware Log to upload the device logs."
+msgstr ""
+"O dispositivo atual está offline, por isso não é possível obter os registros "
+"do dispositivo no momento. Você ainda pode enviar o feedback. Quando o "
+"dispositivo voltar a ficar online, você poderá enviar o feedback novamente "
+"ou acessar Configurações > Enviar Registro do Firmware para enviar os "
+"registros do dispositivo."
+
+msgid "Slicing software operation log"
+msgstr "Registro de operação do software de fatiamento"
+
+msgid "App operation log"
+msgstr "Registro de operação do aplicativo"
+
+msgid "Device operation log"
+msgstr "Registro de operação do dispositivo"
+
+msgid "Add Device"
+msgstr "Adicionar Dispositivo"
+
+msgid "Select Device"
+msgstr "Selecionar Dispositivo"
+
+msgid "Associate files to Flash Studio"
+msgstr "Associar arquivos ao Flash Studio"
+
+msgid "Associate .3mf files to Flash Studio"
+msgstr "Associar arquivos .3mf ao Flash Studio"
+
+msgid "Associate .stl files to Flash Studio"
+msgstr "Associar arquivos .stl ao Flash Studio"
+
+msgid "Associate .step/.stp files to Flash Studio"
+msgstr "Associar arquivos .step/.stp ao Flash Studio"
+
+msgid "Flow Calibration"
+msgstr "Calibração de Fluxo"
+
+msgid ""
+"Flash Studio is based on OrcaSlicer by Softfever, and OrcaSlicer is based"
+" on BambuStudio by Bambulab, which is from PrusaSlicer by Prusa Research. "
+"PrusaSlicer is from Slic3r by Alessandro Ranellucci and the RepRap community"
+msgstr ""
+"O Flash Studio é baseado no OrcaSlicer, da Softfever, e o OrcaSlicer é "
+"baseado no BambuStudio, da Bambulab, que por sua vez deriva do PrusaSlicer, "
+"da Prusa Research. O PrusaSlicer deriva do Slic3r, de Alessandro Ranellucci "
+"e da comunidade RepRap"
